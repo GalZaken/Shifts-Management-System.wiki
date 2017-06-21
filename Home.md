@@ -8,7 +8,12 @@ The goal of the project is to develop shifts management system - WEB application
 <br/>
 ## Project Calendar:
 ### [Calendar](https://teamup.com/ksaaf83e445dd25044)
+...
 <br/>
 ## Project Documents:
+### [Proposal](https://github.com/GalZaken/Shifts-Management-System/blob/master/Project%20proposal.docx)
+...
+<br/>
+## Team:
+### Gal Zaken & Ofir Nagadi
 ### [Team Page](https://github.com/GalZaken/Shifts-Management-System/wiki/Team)
-### [Project Proposal](https://github.com/GalZaken/Shifts-Management-System/blob/master/Documents/Project%20proposal.docx?raw=true)
